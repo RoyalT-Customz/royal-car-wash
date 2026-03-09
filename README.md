@@ -91,5 +91,3 @@ No manual configuration needed - it just works!
 
 For issues or questions, please contact RoyalT Customz.
 https://discord.gg/royalt
-
-
