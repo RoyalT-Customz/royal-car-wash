@@ -24,8 +24,7 @@ server_scripts {
 }
 
 dependencies {
-    'ox_lib',
-    'rt-notify'
+    'ox_lib'
 }
 
 lua54 'yes'
